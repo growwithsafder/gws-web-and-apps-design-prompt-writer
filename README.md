@@ -120,10 +120,12 @@ Ask naturally:
 ## About the author
 
 **Muhammad Safder Imam**
-Full Stack Developer · E-commerce, Web & AI Skills Trainer · CRO Specialist
+AI Engineer · Shopify & HubSpot Developer · AI Automation & Vibe Coder
 Karachi, Pakistan · 15+ years of experience
 
-Founder of **Grow With Safder (GWS)**, a practical technology education brand covering web development, e-commerce, UI/UX, CRO and AI skills.
+Team Lead for Shopify, HubSpot CMS and full stack development, with 100+ UI/UX designs converted into production-ready web experiences. Founder of **Grow With Safder (GWS)** and Smart AI Trainer & Lead Mentor, teaching practical web development, e-commerce, UI/UX and AI-powered workflows.
+
+[GitHub](https://github.com/growwithsafder) · [LinkedIn](https://www.linkedin.com/in/safder-imam/) · [Website](https://growwithsafder.com/)
 
 I built this skill from my day-to-day work designing websites and apps and teaching students to use AI design tools like Google Stitch and Figma. It packages the prompt structure I use so you get production-ready designs instead of generic AI templates.
 
