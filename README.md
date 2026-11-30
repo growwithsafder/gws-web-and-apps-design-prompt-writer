@@ -53,7 +53,7 @@ The agent only reads the skill's `name` and `description` at startup. The full `
 ### Option A: one command for any supported agent
 
 ```bash
-npx skills add <your-username>/gws-web-and-apps-design-prompt-writer
+npx skills add growwithsafder/gws-web-and-apps-design-prompt-writer
 ```
 
 Detects the coding agents installed on your machine (Claude Code, Codex, Gemini CLI, Cursor, Copilot, etc.) and installs the skill into each one's skills folder.
@@ -67,17 +67,17 @@ Detects the coding agents installed on your machine (Claude Code, Codex, Gemini 
 **Claude Code**
 ```bash
 # Personal (all projects)
-git clone https://github.com/<your-username>/gws-web-and-apps-design-prompt-writer.git ~/.claude/skills/gws-web-and-apps-design-prompt-writer
+git clone https://github.com/growwithsafder/gws-web-and-apps-design-prompt-writer.git ~/.claude/skills/gws-web-and-apps-design-prompt-writer
 
 # Single project
-git clone https://github.com/<your-username>/gws-web-and-apps-design-prompt-writer.git .claude/skills/gws-web-and-apps-design-prompt-writer
+git clone https://github.com/growwithsafder/gws-web-and-apps-design-prompt-writer.git .claude/skills/gws-web-and-apps-design-prompt-writer
 ```
 
 ### OpenAI
 
 **Codex CLI**
 ```bash
-git clone https://github.com/<your-username>/gws-web-and-apps-design-prompt-writer.git ~/.codex/skills/gws-web-and-apps-design-prompt-writer
+git clone https://github.com/growwithsafder/gws-web-and-apps-design-prompt-writer.git ~/.codex/skills/gws-web-and-apps-design-prompt-writer
 ```
 
 **ChatGPT**
@@ -90,10 +90,10 @@ If your plan shows a Skills option, upload the ZIP there. Otherwise, create a **
 **Gemini CLI**
 ```bash
 # Personal (user scope)
-gemini skills install https://github.com/<your-username>/gws-web-and-apps-design-prompt-writer
+gemini skills install https://github.com/growwithsafder/gws-web-and-apps-design-prompt-writer
 
 # Current project only
-gemini skills install https://github.com/<your-username>/gws-web-and-apps-design-prompt-writer --scope workspace
+gemini skills install https://github.com/growwithsafder/gws-web-and-apps-design-prompt-writer --scope workspace
 ```
 Gemini CLI asks for confirmation the first time it activates the skill.
 
